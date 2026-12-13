@@ -68,6 +68,11 @@
 </td>
 </tr>
 
+<td align="center" width="20%">
+<span><b><center>NodeJS</center></b></span> 
+<img height=60px src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-plain.svg"> 
+</td>
+
 <tr>
 <td align="center" width="20%">
 <span><b><center>Java</center></b></span> 
@@ -150,8 +155,8 @@
 </td>
 
 <td align="center" width="20%">
-<span><b><center>NodeJS</center></b></span> 
-<img height=60px src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-plain.svg"> 
+<span><b><center>MatLab</center></b></span> 
+<img height=60px src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/matlab/matlab-original.svg"> 
 </td>
 
 <td align="center" width="20%">
@@ -177,11 +182,13 @@
   </h2></p>
 </div>
 
-- Técnico Nivel Superior en Data Science [IPP] Actualmente
-- Desarrollo Fullstack React/Javascript [Desafío Latam] Actualmente 
-- Desarrollo de Aplicaciones Móviles Android Trainee [AIEP] 2022 (https://drive.google.com/file/d/19qDyqdSu0aC57OP6zEsgMbXrmnSKXa2_/view?usp=sharing) 
+- TNS en Data Science y Análisis de Datos [ECS] Actualmente
+- Desarrollo Fullstack React/Javascript [Desafío Latam] 2026
+- Certificación SENCE en Administración de Bases De Datos 2026 [Sustantiva](https://drive.google.com/file/d/1Z03ARTIV3O7b0eOPmcq1qhy5UDB94I9P/view?usp=sharing) 
 - Curso de Android 13 con Kotlin intensivo y práctico 2023 [UDEMY](https://www.udemy.com/course/kotlin-intensivo/)
 - The Complete Web Development 2023  [UDEMY](https://www.udemy.com/course/the-complete-web-development-bootcamp/)
+- Desarrollo de Aplicaciones Móviles Android  [AIEP] 2022 (https://drive.google.com/file/d/19qDyqdSu0aC57OP6zEsgMbXrmnSKXa2_/view?usp=sharing) 
+
 
 <br>
 
